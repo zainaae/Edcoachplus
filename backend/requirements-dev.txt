@@ -1,0 +1,4 @@
+# Dev/test dependencies for EdCoach+ backend.
+# httpx is already a runtime dependency (required by fastapi.testclient.TestClient).
+pytest==8.3.4
+email-validator==2.2.0
